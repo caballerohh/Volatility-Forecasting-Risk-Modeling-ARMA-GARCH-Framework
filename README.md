@@ -1,5 +1,5 @@
 > [!IMPORTANT]
-> **Legacy repository.** This project has been consolidated into [Risk-and-Portfolio-Engine](https://github.com/caballerohh/Risk-and-Portfolio-Engine), which contains the current conditional-risk and ARMA-GARCH workflow. This repository remains public only for version history and project traceability.
+> **Legacy repository — integrated into the Conditional Risk Modeling area.** The code, report and ARMA-GARCH components from this project have been incorporated into [Risk-and-Portfolio-Engine](https://github.com/caballerohh/Risk-and-Portfolio-Engine), which contains the current conditional-risk workflow. This repository remains public only for version history and project traceability.
 
 # 📈 Volatility-Forecasting-Risk-Modeling-ARMA-GARCH-Framework
 
