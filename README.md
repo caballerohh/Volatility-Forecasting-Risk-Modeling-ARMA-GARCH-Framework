@@ -1,3 +1,6 @@
+> [!IMPORTANT]
+> **Legacy repository.** This project has been consolidated into [Risk-and-Portfolio-Engine](https://github.com/caballerohh/Risk-and-Portfolio-Engine), which contains the current conditional-risk and ARMA-GARCH workflow. This repository remains public only for version history and project traceability.
+
 # 📈 Volatility-Forecasting-Risk-Modeling-ARMA-GARCH-Framework
 
 This repository implements an advanced econometric framework using **ARMA-GARCH models** to capture conditional heteroskedasticity and improve the accuracy of **Value at Risk (VaR)** estimations. The project moves beyond static historical analysis to provide a dynamic, forward-looking view of risk across a diversified asset universe.
@@ -8,8 +11,6 @@ This repository implements an advanced econometric framework using **ARMA-GARCH 
 
 ## 📖 Extended Overview
 This project focuses on the quantitative modeling of financial time series with a weekly frequency (**January 2015 to November 2025**). By applying **ARMA(0,0)-GARCH(1,1)** models, the analysis successfully filters returns to identify "Volatility Clustering" and leverage effects, ensuring that risk metrics like **VaR 95%** are statistically validated through rigorous backtesting.
-
-
 
 ### 🎯 Key Objectives of the Analysis
 * **Time Series Diagnosis:** Implementation of Augmented Dickey-Fuller (ADF) tests for stationarity and Ljung-Box tests to identify autocorrelation in returns and squared residuals.
